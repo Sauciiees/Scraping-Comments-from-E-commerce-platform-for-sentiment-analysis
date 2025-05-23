@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+jupyter = "*"
+tqdm = "*"
+datasets = "*"
+scikit-learn = "*"
+pandas = "*"
+matplotlib = "*"
+pythainlp = "*"
+gensim = "*"
+plotly = "*"
+tf-keras = "*"
+transformers = {extras = ["torch"], version = "*"}
+requests = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
